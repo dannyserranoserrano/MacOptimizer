@@ -160,3 +160,8 @@ A Disco Externo (`/Volumes/TU_DISCO/MacOptimizer/archive/`):
 - LaunchAgents del instalador convertidos en plantillas con `__HOME__`.
 - Instalador `.dmg` reconstruido y verificado sin datos personales.
 - Historial de git reescrito y repositorio recreado para eliminar los commits anteriores.
+
+## 2026-12-23 (3) — Licencia y autoría
+
+- Añadida licencia MIT (reutilización permitida).
+- Autor de los commits: Danny Serrano.

@@ -80,4 +80,5 @@ También hay ejemplos de configuración: `config/moves.manifest.example` y
 
 ## Licencia
 
-Uso personal. Sin licencia pública por ahora.
+[MIT](LICENSE) © 2026 Danny Serrano. Puedes usar, modificar y redistribuir el proyecto
+citando el aviso de copyright.

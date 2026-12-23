@@ -29,6 +29,7 @@ rsync -a --exclude '.DS_Store' "$ROOT/scripts/" "$STAGE/MacOptimizer/scripts/"
 rsync -a --exclude '.DS_Store' --exclude "DOCUMENTOS_UBICACIONES.md" --exclude "INDEX.md" "$ROOT/docs/" "$STAGE/MacOptimizer/docs/"
 rsync -a --exclude '.DS_Store' --exclude "moves.manifest" --exclude "widget-disks.txt" "$ROOT/config/" "$STAGE/MacOptimizer/config/"
 cp "$ROOT/README.md" "$STAGE/MacOptimizer/README.md"
+cp "$ROOT/LICENSE" "$STAGE/MacOptimizer/LICENSE"
 
 # Tareas programadas
 mkdir -p "$STAGE/LaunchAgents"
