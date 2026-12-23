@@ -1,0 +1,7 @@
+[Unit]
+Description=MacOptimizer - auditoría completa (semanal)
+
+[Service]
+Type=oneshot
+ExecStart=%h/MacOptimizer/scripts/mac-optimizer-agent.sh audit
+WorkingDirectory=%h/MacOptimizer

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.danielserrano.macoptimizer.health</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__HOME__/MacOptimizer/scripts/mac-storage-health.sh</string>
+    </array>
+    <key>StartInterval</key>
+    <integer>86400</integer>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>__HOME__/MacOptimizer/logs/launchd-health.out</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/MacOptimizer/logs/launchd-health.err</string>
+</dict>
+</plist>

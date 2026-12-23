@@ -1,0 +1,7 @@
+[Unit]
+Description=MacOptimizer - salud de almacenamiento (diaria)
+
+[Service]
+Type=oneshot
+ExecStart=%h/MacOptimizer/scripts/mac-storage-health.sh
+WorkingDirectory=%h/MacOptimizer

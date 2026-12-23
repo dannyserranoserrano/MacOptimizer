@@ -1,0 +1,7 @@
+[Unit]
+Description=MacOptimizer - limpieza mensual
+
+[Service]
+Type=oneshot
+ExecStart=%h/MacOptimizer/scripts/mac-clean-all.sh
+WorkingDirectory=%h/MacOptimizer

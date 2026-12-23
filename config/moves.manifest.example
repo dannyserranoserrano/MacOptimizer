@@ -1,0 +1,12 @@
+# MacOptimizer moves manifest (ejemplo)
+# Formato: ACCION|origen|destino
+# ACCION: MOVE o CLEAN. Las líneas con # se ignoran.
+# MOVE copia, verifica el tamaño y solo entonces borra el original.
+
+# ===== Limpieza de cachés regenerables =====
+# CLEAN|$HOME/Library/Caches
+# CLEAN|$HOME/.npm/_npx
+
+# ===== Movimientos al disco externo =====
+# MOVE|$HOME/Downloads/archivo-grande.img|/Volumes/TU_DISCO/MacOptimizer/archive/downloads/archivo-grande.img
+# MOVE|$HOME/proyecto-antiguo|/Volumes/TU_DISCO/MacOptimizer/archive/proyecto-antiguo

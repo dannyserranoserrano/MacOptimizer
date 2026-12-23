@@ -1,0 +1,21 @@
+# Datos generados en tiempo de ejecución
+logs/
+reports/
+backups/
+archive/
+
+# Instaladores (se distribuyen como release, no en git)
+installer/*.dmg
+
+# Basura del sistema
+.DS_Store
+._*
+*.swp
+
+# Configuración y documentos personales de esta máquina
+.env
+INDEX.md
+docs/DOCUMENTOS_UBICACIONES.md
+config/moves.manifest
+config/widget-disks.txt
+

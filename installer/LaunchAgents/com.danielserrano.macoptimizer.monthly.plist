@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.danielserrano.macoptimizer.monthly</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>-c</string>
+        <string>__HOME__/MacOptimizer/scripts/mac-cache-clean.sh && __HOME__/MacOptimizer/scripts/mac-optimizer-agent.sh audit && __HOME__/MacOptimizer/scripts/mac-storage-health.sh && __HOME__/MacOptimizer/scripts/mac-integrity-check.sh</string>
+    </array>
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Day</key>
+        <integer>1</integer>
+        <key>Hour</key>
+        <integer>10</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>__HOME__/MacOptimizer/logs/launchd-monthly.out</string>
+    <key>StandardErrorPath</key>
+    <string>__HOME__/MacOptimizer/logs/launchd-monthly.err</string>
+</dict>
+</plist>
